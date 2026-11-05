@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS dataset recorded during real use of a cosmetic product",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from 30 healthy female participants (ages 20-22) recorded during a single, real use of a cosmetic product. Continuous-wave recordings were acquired with a Hitachi ETG-4000 (52 channels, two wavelengths) across task phases of applying, baseline, evaluating, and typing. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "Hemodynamics were recorded with a Hitachi ETG-4000 in a 3x11 probe mode (52 channels, about 704 and 829 nm, 10 Hz sampling). Each recording has 6 trials with 4 marked phases (Apply, Baseline, Evaluate, Type). Digitiser positions were collected with a Polhemus ISOTRAK II.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Duncan, Keith Kawabata": {},
     "Ippeita Dan": {},
@@ -8,6 +13,32 @@
     "Sato, Chiho": {},
     "Tokuda, Tatsuya": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Cosmetics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003358"
+    },
+    {
+      "term": "willingness to pay"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.7409834",
@@ -30,14 +61,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "180 MB (31 files)"
   ],
@@ -46,31 +74,5 @@
     ".snirf",
     ".tsv"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy young female participants during a single, real use of a cosmetic product. Brain hemodynamics were measured with a Hitachi ETG-4000 (52 channels, 3x11 probe) across task phases (baseline, apply, evaluate, type). The data relate to willingness-to-pay-associated prefrontal activation and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Hitachi ETG-4000 continuous-wave fNIRS recordings at 10 Hz with 52 channels in a 3x11 probe layout, at two wavelengths (approximately 704 and 829 nm). Six trials per participant, each with four marked phases (Apply, Baseline, Evaluate, Type). 3D digitiser positions were recorded with a Polhemus ISOTRAK II.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "Cosmetics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003358"
-    },
-    {
-      "term": "willingness to pay"
-    },
-    {
-      "term": "consumer neuroscience"
-    }
-  ],
-  "source_hash": "c279385b39fa4f5ed479168837ed82e0d4b4451ad3af5931cff18a7522ffcfad"
+  "source_hash": "d013181be91ce7ffa2797063cdb8ac9bd88328e45eea93d483e0c4eae2da651d"
 }
