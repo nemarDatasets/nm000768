@@ -20,7 +20,7 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 
 - Recordings converted: 30 of 30 selected (table files in the release); subjects: 30; total duration: 5.972 h.
 - fNIRS recording files found by the census, by format: {'table': 30}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 30, 'pos': 30, 'xlsx': 2}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'pos': 30, 'xlsx': 2}. They stay available from the source repository.
 - The 30 Subject<nn>.csv files are all converted; not converted: 30 Subject<nn>.pos digitiser files, Behavioral data.xlsx, Questionnaire data.xlsx and Trigger info.txt.
 - Tasks (BIDS task labels): cosmetic.
 - Device (census): Hitachi.
@@ -35,13 +35,17 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 
 ## Conversion
 
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Hitachi ETG-4000 MES csv exports (Mode 3x11, 52 channels): 40 header lines ending with 'Data', a header row 'Probe1,CH1(703.7),CH1(828.7),...,CH52(...),Mark,Time,BodyMovement,RemovalMark,PreScan', one row per sample. CH<k>(<wavelength>) columns are raw light intensities (unit not stated), 52 channels x 2 wavelengths.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 30 of 30 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row).
+
+## Known issues
+
+- Raw light intensity as released contains zero or negative samples in 8 of 30 runs (32 of 3120 channel recordings; 0.088% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples.
 
 ## Optode positions
 
@@ -62,4 +66,3 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 - Behavioral data.xlsx and Questionnaire data.xlsx are not converted.
 - BodyMovement, RemovalMark and PreScan columns are not converted.
 - phase start and end marks are not paired into events with durations (both kept as rows).
-
