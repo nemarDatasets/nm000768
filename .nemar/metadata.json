@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from 30 healthy female participants (ages 20-22) recorded during a single, real use of a cosmetic product. Continuous-wave recordings were acquired with a Hitachi ETG-4000 (52 channels, two wavelengths) across task phases of applying, baseline, evaluating, and typing. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Hemodynamics were recorded with a Hitachi ETG-4000 in a 3x11 probe mode (52 channels, about 704 and 829 nm, 10 Hz sampling). Each recording has 6 trials with 4 marked phases (Apply, Baseline, Evaluate, Type). Digitiser positions were collected with a Polhemus ISOTRAK II.",
+  "title": "Prefrontal fNIRS during real use of a cosmetic product (Duncan et al. 2019)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy young female participants during a single, real use of a cosmetic product. Prefrontal hemodynamics were measured with a Hitachi ETG-4000 (52 channels, 3x11 probe) across repeated trials with apply, baseline, evaluate and type phases. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release, which was collected to study willingness-to-pay-associated prefrontal activation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 (3x11 probe, 52 channels, two wavelengths around 703 and 828 nm) at 10 Hz. Each participant completed 6 trials with four marked phases (Apply, Baseline, Evaluate, Type). Digitiser positions were acquired with a Polhemus ISOTRAK II.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,25 +18,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-infrared spectroscopy"
     },
     {
-      "term": "Cosmetics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003358"
+      "term": "prefrontal cortex"
     },
     {
       "term": "willingness to pay"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "cosmetics"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "neuroeconomics"
     }
   ],
   "related_identifiers": [
@@ -67,12 +61,21 @@
     "nirs"
   ],
   "sizes": [
-    "180 MB (31 files)"
+    "424 MB (95 files)"
   ],
   "formats": [
+    ".csv",
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".pos",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".xlsx"
   ],
-  "source_hash": "d013181be91ce7ffa2797063cdb8ac9bd88328e45eea93d483e0c4eae2da651d"
+  "source_hash": "a568c262ce5473cd93bcabc50deb3b1116f6563e25249b644525151c57b89cd2"
 }
