@@ -1,0 +1,18 @@
+{
+ "id": "figshare_7409834",
+ "cid": "figshare:7409834",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "5.89",
+ "participants": "30",
+ "format": "generic:csv",
+ "device": "Hitachi",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.25",
+ "n_files": "63",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/7409834",
+ "title": "fNIRS dataset recorded during real use of a cosmetic product"
+}

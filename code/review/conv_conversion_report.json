@@ -1,0 +1,1496 @@
+{
+  "id": "figshare_7409834",
+  "cid": "figshare:7409834",
+  "format": "table",
+  "formats_seen": {
+    "table": 30,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 30,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 5898,
+      "n_times_out": 5898,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5898,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 583.5,
+      "events_min_onset_s": 74.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 589.8,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7041,
+      "n_times_out": 7041,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7041,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 697.8,
+      "events_min_onset_s": 111.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 704.1,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6666,
+      "n_times_out": 6666,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6666,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 660.3,
+      "events_min_onset_s": 62.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 666.6,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6276,
+      "n_times_out": 6276,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6276,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 621.4,
+      "events_min_onset_s": 86.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 627.6,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7138,
+      "n_times_out": 7138,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7138,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 707.5,
+      "events_min_onset_s": 103.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 713.8,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6823,
+      "n_times_out": 6823,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6823,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 676.0,
+      "events_min_onset_s": 92.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 682.3,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7261,
+      "n_times_out": 7261,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7261,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 719.7,
+      "events_min_onset_s": 106.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 726.1,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6596,
+      "n_times_out": 6596,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6596,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 653.2,
+      "events_min_onset_s": 90.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 659.6,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 8348,
+      "n_times_out": 8348,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 8348,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 802.4,
+      "events_min_onset_s": 109.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 834.8,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 8112,
+      "n_times_out": 8112,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 8112,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 778.7,
+      "events_min_onset_s": 121.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 811.2,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7327,
+      "n_times_out": 7327,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7327,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 700.4,
+      "events_min_onset_s": 83.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 732.7,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7040,
+      "n_times_out": 7040,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7040,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 671.6,
+      "events_min_onset_s": 76.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 704.0,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6969,
+      "n_times_out": 6969,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6969,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 664.4,
+      "events_min_onset_s": 75.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 696.9,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7678,
+      "n_times_out": 7678,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7678,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 735.4,
+      "events_min_onset_s": 95.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 767.8,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7117,
+      "n_times_out": 7117,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7117,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 679.3,
+      "events_min_onset_s": 86.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 711.7,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6754,
+      "n_times_out": 6754,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6754,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 643.0,
+      "events_min_onset_s": 84.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 675.4,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7181,
+      "n_times_out": 7181,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7181,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 685.6,
+      "events_min_onset_s": 77.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 718.1,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7517,
+      "n_times_out": 7517,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7517,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 719.2,
+      "events_min_onset_s": 86.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 751.7,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7476,
+      "n_times_out": 7476,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7476,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 715.1,
+      "events_min_onset_s": 88.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 747.6,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 8291,
+      "n_times_out": 8291,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 8291,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 796.6,
+      "events_min_onset_s": 87.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 829.1,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7088,
+      "n_times_out": 7088,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7088,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 676.3,
+      "events_min_onset_s": 87.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 708.8,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7443,
+      "n_times_out": 7443,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7443,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 711.9,
+      "events_min_onset_s": 79.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 744.3,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7713,
+      "n_times_out": 7713,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7713,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 738.9,
+      "events_min_onset_s": 103.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 771.3,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7148,
+      "n_times_out": 7148,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7148,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 682.4,
+      "events_min_onset_s": 81.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 714.8,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6491,
+      "n_times_out": 6491,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6491,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 616.7,
+      "events_min_onset_s": 63.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 649.1,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6436,
+      "n_times_out": 6436,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6436,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 611.2,
+      "events_min_onset_s": 63.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 643.6,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7159,
+      "n_times_out": 7159,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7159,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 683.4,
+      "events_min_onset_s": 75.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 715.9,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-28/nirs/sub-28_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7191,
+      "n_times_out": 7191,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999147,
+      "fs_out": 9.999999999999147,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7191,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 686.7,
+      "events_min_onset_s": 80.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 719.1,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-29/nirs/sub-29_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6813,
+      "n_times_out": 6813,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999858,
+      "fs_out": 9.999999999999858,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6813,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 648.9,
+      "events_min_onset_s": 59.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 681.3,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    },
+    {
+      "bids": "sub-30/nirs/sub-30_task-cosmetic_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 7991,
+      "n_times_out": 7991,
+      "n_ch_src": 104,
+      "n_ch_out": 104,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999997726,
+      "fs_out": 9.999999999997726,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7991,
+      "mne_n_ch": 104,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row)"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 792.7,
+      "events_min_onset_s": 121.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 799.1,
+      "pos_dim": 0,
+      "n_channels": 104,
+      "types": {
+        "NIRSCWAMPLITUDE": 104
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 30
+  },
+  "subjects": 30,
+  "subjects_census": "30",
+  "subjects_expected": 30,
+  "hours": 5.972,
+  "n_ok": 30,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 113.2
+}

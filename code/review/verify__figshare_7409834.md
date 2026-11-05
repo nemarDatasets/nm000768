@@ -1,0 +1,4 @@
+VERIFY: RESOLVED
+P1-1 RESOLVED (config path) README Events line 54 now gives the code labels from 'Trigger info.txt' (1 Apply, 2 Baseline, 4 Evaluate, 9 Type) and states that each phase is marked twice (start/end) with the same code, 48 rows per recording; Known gaps line 64 discloses that start/end marks are not paired into events with durations (config configs/figshare_7409834.json events_note + known_gaps, snapshot 855021f909). The NEEDS_CODE option (marker_pairs onset_offset + marker_labels) is not implemented; it is an enhancement, not a blocker.
+Gate: STATE last line gated_ok (2026-11-05T05:16:25Z, commit 855021f909); GATE_OK, validator 0 errors, roundtrip data_exact 30/30, privacy 0 findings.
+Privacy: subject labels sub-01..sub-30 (numeric). SNIRF metaDataTags hold only SubjectID (= label), MeasurementDate/Time and units. No personal-name-like values found.

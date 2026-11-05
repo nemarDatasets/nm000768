@@ -1,0 +1,44 @@
+{
+ "reader": "table",
+ "include_regex": "^Subject\\d{2}\\.csv$",
+ "table": {
+  "kind": "csv",
+  "sep": ",",
+  "skiprows": 40,
+  "header": true,
+  "time_col": null,
+  "fs": 10,
+  "fs_source": "file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row",
+  "columns": "^CH\\d+\\(\\d+(?:\\.\\d+)?\\)$",
+  "kind_map": {
+   "raw:695": "\\((?:6[5-9]\\d|7[0-4]\\d)(?:\\.\\d+)?\\)",
+   "raw:830": "\\((?:8[0-6]\\d)(?:\\.\\d+)?\\)"
+  },
+  "channel_regex": "^CH(\\d+)\\(",
+  "marker_col": "Mark"
+ },
+ "subject_regex": "^Subject(\\d{2})\\.csv$",
+ "subjects_expected": 30,
+ "subjects_evidence": "figshare description: 'A dataset of 30 female participants ... with 1 csv file of brain data per subject'; 30 files Subject01..Subject30.csv",
+ "task": "cosmetic",
+ "wavelengths_evidence": "figshare description: 'ETG-4000 (Hitachi Medical Corporation ...), with two wavelengths of near-infrared light (695 and 830 nm)'; file header 'Wave[nm],695,830'. The per-channel measured wavelengths in the column labels (702.3-704.5 nm and 827.9-830.1 nm) are mapped to the nominal 695/830",
+ "table_note": "Hitachi ETG-4000 MES csv exports (Mode 3x11, 52 channels): 40 header lines ending with 'Data', a header row 'Probe1,CH1(703.7),CH1(828.7),...,CH52(...),Mark,Time,BodyMovement,RemovalMark,PreScan', one row per sample. CH<k>(<wavelength>) columns are raw light intensities (unit not stated), 52 channels x 2 wavelengths.",
+ "not_converted_note": "The 30 Subject<nn>.csv files are all converted; not converted: 30 Subject<nn>.pos digitiser files, Behavioral data.xlsx, Questionnaire data.xlsx and Trigger info.txt.",
+ "participants_note": [
+  "Release text: 30 female participants, average age 21.2 (SD 0.86, range 20-22); no per-subject demographics are given. The csv header fields Sex/Age are export-template placeholders and are not used."
+ ],
+ "events_note": "Events come from the Mark column; codes per the release's 'Trigger info.txt': 1 = Apply, 2 = Baseline, 4 = Evaluate, 9 = Type. Each phase is marked twice with the same code, at its start and at its end, so consecutive rows with the same trial_type are the onset and the offset of one phase (6 trials x 4 phases x 2 marks = 48 rows per recording); trial_type is the raw code and duration is n/a (the phase duration is the offset row minus the onset row).",
+ "known_gaps": [
+  "source/detector pairs of the ETG-4000 3x11 probe are not reconstructed by the table reader: S<k>_D<k> = channel k (mne.io.read_raw_hitachi would give them, but the converter's read_hitachi_mes currently crashes on the Mark/BodyMovement/RemovalMark/PreScan stim channels)",
+  "3D digitiser positions (Subject<nn>.pos, Polhemus ISOTRAK II) are not converted",
+  "intensity unit not stated",
+  "per-channel measured wavelengths (702.3-704.5, 827.9-830.1 nm) are stored as the nominal 695/830 nm",
+  "Behavioral data.xlsx and Questionnaire data.xlsx are not converted",
+  "BodyMovement, RemovalMark and PreScan columns are not converted",
+  "phase start and end marks are not paired into events with durations (both kept as rows)"
+ ],
+ "known_issues": [
+  "Raw light intensity as released contains zero or negative samples in 8 of 30 runs (32 of 3120 channel recordings; 0.088% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
+ ],
+ "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/figshare_7409834.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 19532 negative and 95 zero samples of 22358128, 32 channel recordings with any non-positive sample, 1 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+}

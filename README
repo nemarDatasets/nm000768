@@ -1,4 +1,4 @@
-# fNIRS dataset recorded during real use of a cosmetic product
+# Prefrontal fNIRS during real use of a cosmetic product (Duncan et al. 2019)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -66,3 +66,11 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 - Behavioral data.xlsx and Questionnaire data.xlsx are not converted.
 - BodyMovement, RemovalMark and PreScan columns are not converted.
 - phase start and end marks are not paired into events with durations (both kept as rows).
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/figshare_7409834/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (raw (note): 6% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.3389_fnhum.2019.00016.pdf: open-access PDF of the paper (CC-BY).

@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS dataset recorded during real use of a cosmetic product",
+  "Name": "Prefrontal fNIRS during real use of a cosmetic product (Duncan et al. 2019)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

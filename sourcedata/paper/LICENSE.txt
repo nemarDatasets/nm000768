@@ -1,0 +1,9 @@
+Paper: Willingness-to-Pay-Associated Right Prefrontal Activation During a Single, Real Use of Cosmetics as Revealed by Functional Near-Infrared Spectroscopy
+DOI: https://doi.org/10.3389/fnhum.2019.00016
+Journal / year: Frontiers in Human Neuroscience 2019
+File: 10.3389_fnhum.2019.00016.pdf (sha256 b552004e92e33aa1435919ecd20a5f7017283c9eeb74baf1413cecb43f023b32, 3983872 bytes)
+Downloaded from: https://www.frontiersin.org/articles/10.3389/fnhum.2019.00016/pdf (final URL https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2019.00016/pdf)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W2912010436 location https://doi.org/10.3389/fnhum.2019.00016 field "license" = 'cc-by'; retrieved 2026-11-05T11:14:58Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

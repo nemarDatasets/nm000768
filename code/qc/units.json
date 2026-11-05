@@ -1,0 +1,66 @@
+{
+ "id": "figshare_7409834",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/l9/corr/figshare_7409834/bids",
+ "n_recordings": 30,
+ "n_read": 30,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 30,
+   "verdict": "NOTE",
+   "verdict_counts": {
+    "OK": 29,
+    "NOTE": 1
+   },
+   "reasons": {
+    "6% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 1
+   },
+   "units_channels_tsv": {
+    "n/a": 3120
+   },
+   "units_snirf": {
+    "none": 3120
+   },
+   "median_channel_sd_p50": 0.143139,
+   "median_channel_sd_range": [
+    0.095706,
+    0.263582
+   ],
+   "median_level_p50": 2.19578,
+   "magnitude_suggests": {},
+   "flag_examples": [
+    "sub-13/nirs/sub-13_task-cosmetic_nirs.snirf"
+   ]
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.0": 30
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 30
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 30,
+  "events_total": 1440,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "raw (note): 6% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)"
+ ],
+ "verdict": "OK",
+ "seconds": 28.8
+}
