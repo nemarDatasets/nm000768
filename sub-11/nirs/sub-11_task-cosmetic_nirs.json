@@ -1,0 +1,9 @@
+{
+  "TaskName": "cosmetic",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 104,
+  "NIRSSourceOptodeCount": 52,
+  "NIRSDetectorOptodeCount": 52,
+  "RecordingDuration": 732.7,
+  "RecordingType": "continuous"
+}
