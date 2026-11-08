@@ -29,5 +29,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2019.00016).",
-  "DatasetVersion": "1.0.1"
+  "DatasetVersion": "1.0.1",
+  "EthicsApprovals": [
+    "under the approval of the local ethics committees of both Chuo University and Shiseido Global Innovation Center"
+  ]
 }
