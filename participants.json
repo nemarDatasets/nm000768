@@ -1,5 +1,10 @@
 {
   "participant_id": {
     "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "age": {
+    "Description": "Age in years, as given per participant by the source table (column 'Q6 age') (unit identified from the values; not stated in the source table, the deposit README or its paper text); the README and paper text give ages without a unit",
+    "Units": "year",
+    "Source": "Per-participant values from the source table sourcedata/figshare_7409834/Questionnaire data.xlsx (sheet 1 'Questionnaire data', column 'Q6 age'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
   }
 }
