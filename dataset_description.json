@@ -32,5 +32,6 @@
   "DatasetVersion": "1.0.1",
   "EthicsApprovals": [
     "under the approval of the local ethics committees of both Chuo University and Shiseido Global Innovation Center"
-  ]
+  ],
+  "Version": "1.0.9"
 }
