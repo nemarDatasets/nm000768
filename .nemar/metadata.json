@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS prefrontal responses to real use of a cosmetic foundation in young women (Kawabata Duncan et al. 2019)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamic responses from 30 healthy young women (ages 20-22) during a single, real use of a cosmetic foundation. Recordings were made with a Hitachi ETG-4000 system (52 channels, 10 Hz) across task phases of applying the product, baseline, evaluation, and type. The data are provided in BIDS-NIRS (SNIRF) format and support research on prefrontal activity associated with cosmetic use and willingness to pay.",
-  "methods_description": "Brain hemodynamics were measured with a Hitachi ETG-4000 fNIRS system (3x11 probe mode, 52 channels, two wavelengths around 695/830 nm, 10 Hz sampling). Each participant completed 6 trials with four phases (Apply, Baseline, Evaluate, Type), marked by trigger codes. Digitiser positions were recorded with a Polhemus ISOTRAK II.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy young women (ages 20-22) during a single, real use of a cosmetic foundation. Prefrontal hemodynamics were measured with a Hitachi ETG-4000 system at 830 nm and a second wavelength near 700 nm. Each session was divided into task phases (apply, baseline, evaluate, type) marked by event triggers. The data were converted to BIDS-NIRS (SNIRF) from a public figshare release.",
+  "methods_description": "Brain hemodynamics were recorded with a Hitachi ETG-4000 (3x11 probe mode, 52 channels, 10 Hz sampling). Each subject performed 6 trials with 4 phases (Apply, Baseline, Evaluate, Type) marked by triggers. Raw light-intensity tables were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,6 +18,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "prefrontal cortex"
     },
     {
@@ -27,12 +32,7 @@
       "term": "willingness to pay"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Hitachi ETG-4000"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "4e1449e0bae587d5999fed1db9c7bbc242b0c3cdefaed02a3920037d784158f6"
+  "source_hash": "de81bd43c982be2c22a2638206ec66be9094c6337c8ea6d5c3e72a8d9096a48c"
 }
