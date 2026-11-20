@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS prefrontal responses to real use of a cosmetic foundation in young women (Kawabata Duncan et al. 2019)",
+  "Name": "fNIRS dataset recorded during real use of a cosmetic product",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
