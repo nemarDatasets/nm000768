@@ -45,3 +45,5 @@
   - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
 1.0.0
   - Initial private deposit.
+2026-11-28
+  - Optode positions added from the release's Hitachi 3D position files (SubjectNN.pos; each participant's digitised 33 probes of the 3x11 holder, mm): SNIRF probe/sourcePos3D and detectorPos3D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged (verified by content hash).

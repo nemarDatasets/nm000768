@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
-  "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "The source file stores no optode positions; optodes.tsv coordinates are n/a."
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions from the Hitachi ETG-4000 3D position file of this participant in the source release (Subject24.pos, section [Probe1], 33 digitised probes of the 3x11 holder; the publication states the probe positions were recorded with a 3D digitizer). Units: millimetres. Frame: that of the position file with the signs of x and y reversed so that +x points to the right ear point, +y to the nasion and +z up (x = -X, y = -Y, z = Z of the file); the origin lies on the line through the two ear points. Reference points of the same file in this frame (mm): LeftEar [-62.9, -0.0, -0.0], RightEar [75.9, 0.0, 0.0], Nasion [-0.0, 94.0, 0.0], Back [20.9, -71.1, 80.7], Top [-2.5, 40.3, 119.1]. No template or MNI registration was applied. The recording files label the optodes per channel (S<k>, D<k> = illuminating and detecting probe of channel k), so several labels share one physical probe and one position."
 }

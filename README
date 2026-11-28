@@ -52,8 +52,12 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 
 ## Optode positions
 
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (b) 3D positions, subject/unstated frame.
+- The recording files now carry optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres); optodes.tsv lists the same coordinates and coordsystem.json describes the frame.
+- Source: the Hitachi ETG-4000 3D position file of each participant in the release (Subject01.pos ... Subject30.pos, section [Probe1]: 33 digitised probes of the 3x11 holder, plus the reference points LeftEar, RightEar, Nasion, Back, Top). The publication (doi:10.3389/fnhum.2019.00016) states that the probe position was recorded with a 3D digitizer and that the 3x11 holder has 17 illuminating and 16 detecting probes arranged alternately at an inter-probe distance of 3 cm, giving 52 channels.
+- Frame and units: millimetres, in the frame of the position file with the signs of x and y reversed so that +x points to the right ear point, +y to the nasion and +z up (x = -X, y = -Y, z = Z of the file); the origin lies on the line through the two ear points. The positions are those of each participant's own digitisation; no template or MNI registration was applied, so coordsystem.json says Other. The reference points of each file are quoted in that participant's coordsystem.json description.
+- Which probe belongs to which channel: the position files number the 33 probes row by row (11 per row; the digitised neighbour distances confirm this: median 30 mm along rows and between rows). In the ETG 3x11 holder odd-numbered probes illuminate (17) and even-numbered probes detect (16); channels 1-10 lie between neighbouring probes of row 1, 11-21 between rows 1 and 2, 22-31 within row 2, 32-42 between rows 2 and 3, 43-52 within row 3. This is the channel order implemented by mne.io.read_raw_hitachi (function _compute_pairs) for the mode stated in every recording header (Mode 3x11). With it, channel 39 falls over the right lateral prefrontal region in every participant, as the publication reports for channel 39.
+- The recording files keep their per-channel optode labels (S<k> and D<k> are the illuminating and detecting probe of channel k), so several labels share one physical probe and therefore one position. Source-detector distances computed from these positions are the digitised distances of each channel (median about 30 mm).
+- The orientation values of the position files (A, E, R, NX, NY, NZ) are not converted.
 
 ## Events
 
@@ -63,7 +67,7 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 ## Known gaps
 
 - source/detector pairs of the ETG-4000 3x11 probe are not reconstructed by the table reader: S<k>_D<k> = channel k (mne.io.read_raw_hitachi would give them, but the converter's read_hitachi_mes currently crashes on the Mark/BodyMovement/RemovalMark/PreScan stim channels).
-- 3D digitiser positions (Subject<nn>.pos, Polhemus ISOTRAK II) are not converted.
+- 3D digitiser positions (Subject<nn>.pos) were added on 2026-11-28 (see Optode positions).
 - intensity unit not stated.
 - per-channel measured wavelengths (702.3-704.5, 827.9-830.1 nm) are stored as the nominal 695/830 nm.
 - Behavioral data.xlsx and Questionnaire data.xlsx are not converted.
