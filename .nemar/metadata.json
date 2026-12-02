@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy young women during a single, real use of a cosmetic foundation product. Prefrontal hemodynamics were measured with a Hitachi ETG-4000 (3x11 probe holder, 52 channels) across apply, baseline, evaluate and type phases. The data accompany a study of willingness-to-pay-associated right prefrontal activation and are provided in BIDS-NIRS (SNIRF) format with digitised optode positions.",
-  "methods_description": "Prefrontal hemodynamics were recorded with a Hitachi ETG-4000 continuous-wave fNIRS system (52 channels, 3x11 holder, 3 cm inter-probe distance, 10 Hz sampling) with a 3D digitizer used to record probe positions. Each participant completed 6 trials with 4 phases each (apply, baseline, evaluate, type), marked by trigger codes.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 young female participants during a single, real use of a cosmetic foundation product. Prefrontal hemodynamics were measured with a Hitachi ETG-4000 (52 channels, 3x11 holder, 10 Hz) and the recordings are converted to BIDS-NIRS (SNIRF) with digitised optode positions. The data support investigation of prefrontal activation associated with willingness to pay for cosmetics.",
+  "methods_description": "Prefrontal hemodynamics were recorded with a Hitachi ETG-4000 using a 3x11 probe holder (17 illuminating and 16 detecting probes, 3 cm spacing, 52 channels) at 10 Hz with 2 wavelengths. Probe positions were digitised in 3D for each participant. Raw CW light-intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "willingness to pay"
     },
     {
-      "term": "consumer neuroscience"
+      "term": "Hitachi ETG-4000"
     }
   ],
   "related_identifiers": [
@@ -69,8 +69,6 @@
     ".csv",
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".pos",
     ".py",
     ".sh",
@@ -80,5 +78,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "80bd46148656be9581fdc2cf854d54d68a8b022613aae680d879681b6234656c"
+  "source_hash": "29d2690cd4ebf1326a2e3e83cc49ff7cb259916efff8cf4f5f4e554d684a51e6"
 }
