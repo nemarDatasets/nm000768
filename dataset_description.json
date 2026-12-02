@@ -24,14 +24,14 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.7409834",
+      "DOI": "10.6084/m9.figshare.7409834",
       "URL": "https://doi.org/10.6084/m9.figshare.7409834"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2019.00016).",
-  "DatasetVersion": "1.0.12",
+  "DatasetVersion": "1.0.13",
   "EthicsApprovals": [
     "under the approval of the local ethics committees of both Chuo University and Shiseido Global Innovation Center"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
