@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 young female participants during a single, real use of a cosmetic foundation product. Prefrontal hemodynamics were measured with a Hitachi ETG-4000 (52 channels, 3x11 holder, 10 Hz) and the recordings are converted to BIDS-NIRS (SNIRF) with digitised optode positions. The data support investigation of prefrontal activation associated with willingness to pay for cosmetics.",
-  "methods_description": "Prefrontal hemodynamics were recorded with a Hitachi ETG-4000 using a 3x11 probe holder (17 illuminating and 16 detecting probes, 3 cm spacing, 52 channels) at 10 Hz with 2 wavelengths. Probe positions were digitised in 3D for each participant. Raw CW light-intensity data were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy young women during a single, real use of a cosmetic foundation product. Prefrontal hemodynamics were measured with a Hitachi ETG-4000 (3x11 probe holder, 52 channels, 10 Hz) and converted to BIDS-NIRS in SNIRF format. The data accompany a study of willingness-to-pay-associated right prefrontal activation during cosmetic use.",
+  "methods_description": "Prefrontal hemodynamics were recorded with a Hitachi ETG-4000 using a 3x11 probe holder (17 illuminating and 16 detecting probes, 3 cm inter-probe distance, 52 channels, 10 Hz sampling, 830 nm among the wavelengths). Probe positions were digitised for each participant with a 3D digitizer. Event markers were stored as stimulus groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "willingness to pay"
     },
     {
-      "term": "Hitachi ETG-4000"
+      "term": "neuroeconomics"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "29d2690cd4ebf1326a2e3e83cc49ff7cb259916efff8cf4f5f4e554d684a51e6"
+  "source_hash": "dd50290aa476565b1ca931c3de17fdc49aa03fc1a5738f1640e1cc00b7b59f44"
 }
