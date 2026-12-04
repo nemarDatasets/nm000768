@@ -1,23 +1,10 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR deposit
 
-## figshare_7409834/: the original release, exactly as downloaded
+## figshare_7409834/: upstream provenance and exclusion record
 
-- Source: figshare figshare:7409834, DOI https://doi.org/10.6084/m9.figshare.7409834, URL https://doi.org/10.6084/m9.figshare.7409834
+- Source: figshare figshare:7409834 (version 4, 2018-12-03T07:47:20Z), DOI https://doi.org/10.6084/m9.figshare.7409834.v4, URL https://figshare.com/articles/dataset/fNIRS_dataset_recorded_during_real_use_of_a_cosmetic_product/7409834/4
 - Title (repository metadata): fNIRS dataset recorded during real use of a cosmetic product
-- Retrieved: 2026-11-03T21:40:55Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Retrieved: 2026-11-03T21:40:55Z by the fNIRS census downloader (all 63 upstream MD5 checksums matched Figshare v4).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 63 of 63 original files (251,823,215 of 251,823,215 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: figshare_7409834/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 63}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 65 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: figshare_7409834/EXCLUDED.tsv.
-- Dates and times: 32 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## paper/
-
-- 10.3389_fnhum.2019.00016.pdf: Willingness-to-Pay-Associated Right Prefrontal Activation During a Single, Real Use of Cosmetics as Revealed by Functional Near-Infrared Spectroscopy (https://doi.org/10.3389/fnhum.2019.00016), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
-
+- Files: 31 of 63 original files retained (`Subject01.pos`–`Subject30.pos` and `Trigger info.txt`, 111,659 bytes; 0 date strings). The 30 dated `Subject*.csv` files and 2 `.xlsx` workbooks (251,711,556 bytes) are omitted on public release; see `figshare_7409834/EXCLUDED.tsv`.
+- The BIDS validator does not read `sourcedata/`.

@@ -13,22 +13,22 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 
 ## Citation and contact
 
-Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya. "fNIRS dataset recorded during real use of a cosmetic product". https://doi.org/10.6084/m9.figshare.7409834. This deposit is a signal-identical BIDS conversion of that release.
+Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya. "fNIRS dataset recorded during real use of a cosmetic product". https://doi.org/10.6084/m9.figshare.7409834.v4. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
 - Repository: figshare (figshare:7409834)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.7409834
-- URL: https://doi.org/10.6084/m9.figshare.7409834
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.7409834.v4 (figshare version 4, 2018-12-03T07:47:20Z)
+- URL: https://figshare.com/articles/dataset/fNIRS_dataset_recorded_during_real_use_of_a_cosmetic_product/7409834/4
 - Creators (repository metadata): Duncan, Keith Kawabata; Ippeita Dan; Tagai, Keiko; Sato, Chiho; Tokuda, Tatsuya
 - Publication year: 2018
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.3389/fnhum.2019.00016 (Willingness-to-Pay-Associated Right Prefrontal Activation During a Single, Real Use of Cosmetics as Revealed by Functional Near-Infrared Spectroscopy) [paper link (confirmed, repo;reverse;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-04)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the CC-BY-4.0 licence stated by Figshare 7409834 v4).
 - Ethics approvals recorded in dataset_description.json: under the approval of the local ethics committees of both Chuo University and Shiseido Global Innovation Center.
 
 
@@ -94,7 +94,7 @@ Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya.
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_7409834/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_7409834/: retains the 30 de-identified `Subject01.pos`–`Subject30.pos` digitiser files, `Trigger info.txt`, `MANIFEST.tsv`, and `EXCLUDED.tsv` (see `sourcedata/README`); the 30 dated raw `Subject*.csv` exports and 2 `.xlsx` workbooks are omitted from this public deposit (`doi:10.6084/m9.figshare.7409834.v4`).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 6% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.

@@ -11,7 +11,7 @@
     "Tokuda, Tatsuya"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.7409834",
+    "https://doi.org/10.6084/m9.figshare.7409834.v4",
     "https://doi.org/10.3389/fnhum.2019.00016"
   ],
   "GeneratedBy": [
@@ -24,14 +24,15 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.7409834",
-      "URL": "https://doi.org/10.6084/m9.figshare.7409834"
+      "DOI": "10.6084/m9.figshare.7409834.v4",
+      "URL": "https://figshare.com/articles/dataset/fNIRS_dataset_recorded_during_real_use_of_a_cosmetic_product/7409834/4",
+      "Version": "figshare version 4 (2018-12-03T07:47:20Z)"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2019.00016).",
-  "DatasetVersion": "1.0.13",
+  "DatasetVersion": "1.0.14",
   "EthicsApprovals": [
     "under the approval of the local ethics committees of both Chuo University and Shiseido Global Innovation Center"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
