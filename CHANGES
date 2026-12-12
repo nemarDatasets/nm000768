@@ -1,4 +1,4 @@
-1.0.15 2026-12-06
+1.0.15 2026-12-12
   - removed 2 redundant original source file(s) (2 x .xlsx) from the release tree.
   - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
