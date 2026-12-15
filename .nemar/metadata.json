@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 young female participants during a single, real use of a cosmetic foundation. Prefrontal hemodynamic responses were measured with a Hitachi ETG-4000 (52 channels, 10 Hz sampling) and converted to BIDS-NIRS (SNIRF) format. The data support investigation of prefrontal activation associated with willingness to pay for cosmetics.",
-  "methods_description": "Brain hemodynamics were recorded with a Hitachi ETG-4000 using a 3x11 probe holder (17 illuminating and 16 detecting probes, 3 cm inter-probe distance, 52 channels, 10 Hz). Probe positions were digitised with a 3D digitizer for each participant. Raw light-intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamics from 30 healthy young women during a single, real use of a cosmetic foundation. Data were acquired with a Hitachi ETG-4000 (52 channels, 10 Hz) and are provided in BIDS-NIRS (SNIRF) format along with digitised optode positions. The dataset supports investigation of prefrontal activation, including right prefrontal activity associated with willingness-to-pay, during real cosmetic use.",
+  "methods_description": "Prefrontal hemodynamics were measured with a Hitachi ETG-4000 using a 3x11 holder (17 illuminating and 16 detecting probes, 3 cm inter-probe distance, 52 channels, 10 Hz sampling). Probe positions were recorded with a 3D digitizer for each participant. Raw light-intensity data were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,16 +20,13 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "prefrontal cortex"
     },
     {
-      "term": "Cosmetics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003358"
+      "term": "cosmetics"
     },
     {
       "term": "willingness to pay"
@@ -80,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e130a7c758779fd92969901337426b17ba8a505333509af6b46afb2efb9d3832"
+  "source_hash": "86c661f42bdec26904f5344b04fdc77c25eeecd893a6b1ed61046123b8cf52ac"
 }
