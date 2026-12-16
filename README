@@ -13,7 +13,7 @@ A dataset of 30 female participants (average age: 21.2, SD : 0.86, range 20-22),
 
 ## Citation and contact
 
-Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya. "fNIRS dataset recorded during real use of a cosmetic product". https://doi.org/10.6084/m9.figshare.7409834.v4. This deposit is a signal-identical BIDS conversion of that release.
+Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya. "fNIRS dataset recorded during real use of a cosmetic product". https://doi.org/10.6084/m9.figshare.7409834.v4. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -34,7 +34,7 @@ Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya.
 
 ## At a glance
 
-- 30 participant(s); 30 SNIRF recording(s); task(s): cosmetic; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 30 participant(s); 30 SNIRF recording(s); task(s): cosmetic; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
