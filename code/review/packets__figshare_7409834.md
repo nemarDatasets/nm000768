@@ -1,9 +1,9 @@
 # Review packet: figshare_7409834
 
 - cid: figshare:7409834 | family: table | census format: generic:csv | device: Hitachi | licence: CC-BY-4.0 | census hours 5.89 | census participants 30
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_7409834/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/855021f909/scripts/fnirs_bids (commit 855021f909)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/855021f909/scripts/fnirs_bids/configs/figshare_7409834.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 855021f909)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json

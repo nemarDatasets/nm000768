@@ -34,7 +34,7 @@ Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya.
 
 ## At a glance
 
-- 30 participant(s); 30 SNIRF recording(s); task(s): cosmetic; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 30 participant(s); 30 SNIRF recording(s); task(s): cosmetic; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (104 optical channels per recording at 10.0 Hz; see Conversion below).
 
 ## Contents of this copy
 
@@ -57,7 +57,7 @@ Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya.
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Hitachi ETG-4000 MES csv exports (Mode 3x11, 52 channels): 40 header lines ending with 'Data', a header row 'Probe1,CH1(703.7),CH1(828.7),...,CH52(...),Mark,Time,BodyMovement,RemovalMark,PreScan', one row per sample. CH<k>(<wavelength>) columns are raw light intensities (unit not stated), 52 channels x 2 wavelengths.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The identity mapping (`01`–`30` -> `01`–`30`, containing no names, initials, or dates) is included in `sourcedata/subject_map.tsv`.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 30 of 30 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row).
@@ -94,7 +94,7 @@ Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya.
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_7409834/: retains the 30 de-identified `Subject01.pos`–`Subject30.pos` digitiser files, `Trigger info.txt`, `MANIFEST.tsv`, and `EXCLUDED.tsv` (see `sourcedata/README`); the 30 dated raw `Subject*.csv` exports and 2 `.xlsx` workbooks are omitted from this public deposit (`doi:10.6084/m9.figshare.7409834.v4`).
+- sourcedata/figshare_7409834/: retains the 30 `Subject01.csv`–`Subject30.csv` Hitachi ETG-4000 source CSVs, 30 `Subject01.pos`–`Subject30.pos` digitiser files, `Trigger info.txt`, `MANIFEST.tsv`, and `EXCLUDED.tsv` (see `sourcedata/README`); the 2 `.xlsx` behavioral and questionnaire workbooks (`Behavioral data.xlsx`, `Questionnaire data.xlsx`) were removed in v1.0.15 and remain available at `doi:10.6084/m9.figshare.7409834.v4`.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 6% of channels have non-positive samples, 1% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.
@@ -113,3 +113,10 @@ Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya.
 ## Source files not included in this release
 
 The original upstream files that the BIDS conversion was made from (2 x .xlsx) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+
+## Directory layout
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `sub-01/`..`sub-30/nirs/`: 30 subject directories containing 30 continuous-wave SNIRF recordings (104 optical channels per recording at 10.0 Hz, `task-cosmetic`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sourcedata/`: upstream Figshare files (`Subject01..30.csv`, `Subject01..30.pos`, `Trigger info.txt`, `MANIFEST.tsv`, `EXCLUDED.tsv`), `sourcedata/subject_map.tsv` (anonymous `01`–`30` identity map), `sourcedata/paper/`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`.
+- `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
+- `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

@@ -5,7 +5,7 @@
   "C": {
    "base": "bad70ce3079fb86d5f7ee417a76334d88028bbee",
    "json_sha256": "6cd5fb791abbe89536c8fbfc392b7c38012c3ac01242fc9741084d302bc9ebff",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000768.json",
+   "path": "<PATH_TO_DATA>",
    "ready_sha256": "0a5fd07e1a2d1a64bfad4e062cfaec713a2617825aa162ebf4842c5a62eb5c29"
   },
   "D": {
@@ -21,10 +21,10 @@
     "derivatives/fnirs-montage/paper_placements.tsv": "7963700b015791eabc424a9ed769cdc36e3c944567ed36f6fadef8635d92e7d1"
    },
    "manifest_sha256": "ba31d9198ff8bffc01c04deb027cb2d4361d086225cb751d0851b49ca584dde4",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000768",
+   "path": "<PATH_TO_DATA>",
    "qa": {
     "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
     "state": "pass"
    },
@@ -33,7 +33,7 @@
   "E": {
    "base": "bad70ce3079f",
    "json_sha256": "11426eac160288e51d0b0290fe1e41620df504e8ce213d6aff6753f33aa27dcd",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_e_1111/participants/nm000768.tsv",
+   "path": "<PATH_TO_DATA>",
    "ready_sha256": "2ecdb02a04b33794f4a8ec5f67f07bc663af84faf8a5b2cf1c4239030434e341",
    "tsv_sha256": "9c786edcb3c0dc0aca3ccf24d45fb53fcbaa117569dfc309362202bc48747365"
   }
@@ -108,7 +108,7 @@
    "n_files": 6,
    "qa": {
     "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
     "state": "pass"
    },

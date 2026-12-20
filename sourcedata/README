@@ -1,14 +1,12 @@
 # sourcedata of this NEMAR deposit
 
-## figshare_7409834/: upstream provenance and exclusion record
+## figshare_7409834/: upstream provenance and retained files
 
 - Source: figshare figshare:7409834 (version 4, 2018-12-03T07:47:20Z), DOI https://doi.org/10.6084/m9.figshare.7409834.v4, URL https://figshare.com/articles/dataset/fNIRS_dataset_recorded_during_real_use_of_a_cosmetic_product/7409834/4
 - Title (repository metadata): fNIRS dataset recorded during real use of a cosmetic product
-- Retrieved: 2026-11-03T21:40:55Z by the fNIRS census downloader (all 63 upstream MD5 checksums matched Figshare v4).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 31 of 63 original files retained (`Subject01.pos`–`Subject30.pos` and `Trigger info.txt`, 111,659 bytes; 0 date strings). The 30 dated `Subject*.csv` files and 2 `.xlsx` workbooks (251,711,556 bytes) are omitted on public release; see `figshare_7409834/EXCLUDED.tsv`.
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see `LICENCE-source.txt`.
+- Retained upstream files: `Subject01.csv`–`Subject30.csv` (30 Hitachi ETG-4000 fNIRS exports), `Subject01.pos`–`Subject30.pos` (30 3D digitiser files), `Trigger info.txt`, `MANIFEST.tsv`, and `EXCLUDED.tsv`.
+- Omitted upstream files: the two `.xlsx` behavioral and questionnaire workbooks (`Behavioral data.xlsx`, `Questionnaire data.xlsx`) were removed in v1.0.15 and remain available at the upstream Figshare DOI above.
+- `sourcedata/subject_map.tsv`: contains only anonymous numeric identity codes (`01`–`30` mapped identically to BIDS labels `01`–`30`; no names, initials, or dates).
+- `sourcedata/paper/`: upstream companion paper text (`10.3389_fnhum.2019.00016.txt`) and `LICENSE.txt`.
 - The BIDS validator does not read `sourcedata/`.
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (2 x .xlsx) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
