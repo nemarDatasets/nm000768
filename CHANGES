@@ -1,6 +1,6 @@
 1.0.18	2026-12-20
 	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, documented 104 optical channels per recording at 10.0 Hz, reconciled README.md and sourcedata/README with actual files on disk (retaining Subject01-30.csv, Subject01-30.pos, Trigger info.txt, and anonymous 01-30 subject_map.tsv; confirming the two .xlsx workbooks were removed in v1.0.15), and added Directory layout section.
+	- Renamed README to README.md, documented 104 optical channels per recording at 10.0 Hz, reconciled README.md and sourcedata/README with actual files on disk (retaining Subject01-30.csv, Subject01-30.pos, Trigger info.txt, and anonymous 01-30 participant_codes.tsv; confirming the two .xlsx workbooks were removed in v1.0.15), and added Directory layout section.
 	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
 
 1.0.17	2026-12-15

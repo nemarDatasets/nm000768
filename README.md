@@ -57,7 +57,7 @@ Duncan, Keith Kawabata, Ippeita Dan, Tagai, Keiko, Sato, Chiho, Tokuda, Tatsuya.
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Hitachi ETG-4000 MES csv exports (Mode 3x11, 52 channels): 40 header lines ending with 'Data', a header row 'Probe1,CH1(703.7),CH1(828.7),...,CH52(...),Mark,Time,BodyMovement,RemovalMark,PreScan', one row per sample. CH<k>(<wavelength>) columns are raw light intensities (unit not stated), 52 channels x 2 wavelengths.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The identity mapping (`01`–`30` -> `01`–`30`, containing no names, initials, or dates) is included in `sourcedata/subject_map.tsv`.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The identity mapping (`01`–`30` -> `01`–`30`, containing no names, initials, or dates) is included in `sourcedata/participant_codes.tsv`.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 30 of 30 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 30 files); the clock-time Time column advances 0.1 s per row).
@@ -117,6 +117,6 @@ The original upstream files that the BIDS conversion was made from (2 x .xlsx) a
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-cosmetic_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-01/`..`sub-30/nirs/`: 30 subject directories containing 30 continuous-wave SNIRF recordings (104 optical channels per recording at 10.0 Hz, `task-cosmetic`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
-- `sourcedata/`: 68 upstream source files total (`Subject01..30.csv`, `Subject01..30.pos`, `Trigger info.txt`, `MANIFEST.tsv`, `EXCLUDED.tsv`, anonymous `01`–`30` `sourcedata/subject_map.tsv`, `sourcedata/paper/`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`).
+- `sourcedata/`: 68 upstream source files total (`Subject01..30.csv`, `Subject01..30.pos`, `Trigger info.txt`, `MANIFEST.tsv`, `EXCLUDED.tsv`, anonymous `01`–`30` `sourcedata/participant_codes.tsv`, `sourcedata/paper/`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`).
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

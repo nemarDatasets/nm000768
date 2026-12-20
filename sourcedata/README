@@ -7,6 +7,6 @@
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see `LICENCE-source.txt`.
 - Retained upstream files: `Subject01.csv`–`Subject30.csv` (30 Hitachi ETG-4000 fNIRS exports), `Subject01.pos`–`Subject30.pos` (30 3D digitiser files), `Trigger info.txt`, `MANIFEST.tsv`, and `EXCLUDED.tsv`.
 - Omitted upstream files: the two `.xlsx` behavioral and questionnaire workbooks (`Behavioral data.xlsx`, `Questionnaire data.xlsx`) were removed in v1.0.15 and remain available at the upstream Figshare DOI above.
-- `sourcedata/subject_map.tsv`: contains only anonymous numeric identity codes (`01`–`30` mapped identically to BIDS labels `01`–`30`; no names, initials, or dates).
+- `sourcedata/participant_codes.tsv`: contains only anonymous numeric identity codes (`01`–`30` mapped identically to BIDS labels `01`–`30`; no names, initials, or dates).
 - `sourcedata/paper/`: upstream companion paper text (`10.3389_fnhum.2019.00016.txt`) and `LICENSE.txt`.
 - The BIDS validator does not read `sourcedata/`.

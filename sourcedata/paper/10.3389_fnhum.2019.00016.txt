@@ -1,7 +1,7 @@
 # Plain text of the paper: Keith J. Kawabata Duncan (first author) (2019). Willingness-to-Pay-Associated Right Prefrontal Activation During a Single, Real Use of Cosmetics as Revealed by Functional Near-Infrared Spectroscopy. Frontiers in Human Neuroscience. https://doi.org/10.3389/fnhum.2019.00016
 # Source of this copy: https://www.frontiersin.org/articles/10.3389/fnhum.2019.00016/pdf (publishedVersion), retrieved 2026-11-08T15:26:19Z; source sha256 b552004e92e33aa1435919ecd20a5f7017283c9eeb74baf1413cecb43f023b32.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the metadata verification (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 
