@@ -117,6 +117,6 @@ The original upstream files that the BIDS conversion was made from (2 x .xlsx) a
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-01/`..`sub-30/nirs/`: 30 subject directories containing 30 continuous-wave SNIRF recordings (104 optical channels per recording at 10.0 Hz, `task-cosmetic`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
-- `sourcedata/`: upstream Figshare files (`Subject01..30.csv`, `Subject01..30.pos`, `Trigger info.txt`, `MANIFEST.tsv`, `EXCLUDED.tsv`), `sourcedata/subject_map.tsv` (anonymous `01`–`30` identity map), `sourcedata/paper/`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`.
+- `sourcedata/`: 68 upstream source files total (`Subject01..30.csv`, `Subject01..30.pos`, `Trigger info.txt`, `MANIFEST.tsv`, `EXCLUDED.tsv`, anonymous `01`–`30` `sourcedata/subject_map.tsv`, `sourcedata/paper/`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`).
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
