@@ -1,5 +1,7 @@
 # fNIRS dataset recorded during real use of a cosmetic product
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 In short: fNIRS prefrontal responses to real use of a cosmetic foundation in young women (Kawabata Duncan et al. 2019).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnhum.2019.00016-blue)](https://doi.org/10.3389/fnhum.2019.00016)
