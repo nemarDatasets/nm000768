@@ -2,4 +2,4 @@
 
 The conversion directory contains a snapshot based on ca02b73ce3, with local paths and contact details sanitized. To use conversion/run.sh, prepare a separate working copy with the Figshare version 4 inputs under sourcedata/figshare_7409834 as described in the script. Those originals are absent from the current dataset. Later additions include digitized optode coordinates and participant age.
 
-The pipeline, review, qc, paper_match and track2 directories document earlier stages of processing and assessment. Their inventories and comparisons refer to those stages. See the root README for the current contents. The processing directory contains an example analysis.
+The pipeline, review, qc and track2 directories document earlier stages of processing and assessment. Their inventories and comparisons refer to those stages. See the root README for the current contents. The processing directory contains an example analysis.

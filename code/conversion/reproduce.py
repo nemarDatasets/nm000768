@@ -19,7 +19,16 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+from pathlib import Path
+from collections import Counter
+import re
+files = [p for p in Path(src).iterdir() if p.is_file()]
+tables = sorted(p for p in files if re.fullmatch(r"Subject[0-9]{2}\.csv", p.name))
+if len(tables) != 30:
+    raise SystemExit("Expected all 30 Hitachi CSV exports from Figshare release 4")
+meas = {"recordings": [{"path": p.name, "format": "generic:csv", "size": p.stat().st_size}
+                       for p in tables],
+        "exts": dict(Counter(p.suffix.lower().lstrip(".") for p in files))}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas
