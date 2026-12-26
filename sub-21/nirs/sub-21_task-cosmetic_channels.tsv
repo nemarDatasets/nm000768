@@ -16,7 +16,7 @@ S7_D7 830	NIRSCWAMPLITUDE	S7	D7	830.0	n/a	good	n/a
 S8_D8 695	NIRSCWAMPLITUDE	S8	D8	695.0	n/a	bad	saturated ceiling/floor >=50% (hi=0.70, lo=0.00)
 S8_D8 830	NIRSCWAMPLITUDE	S8	D8	830.0	n/a	bad	partial-flat signal (flat_frac=0.32)
 S9_D9 695	NIRSCWAMPLITUDE	S9	D9	695.0	n/a	bad	saturated ceiling/floor >=50% (hi=0.73, lo=0.00)
-S9_D9 830	NIRSCWAMPLITUDE	S9	D9	830.0	n/a	good	n/a
+S9_D9 830	NIRSCWAMPLITUDE	S9	D9	830.0	n/a	bad	flat/partial-flat signal (zero_diff_frac=0.40)
 S10_D10 695	NIRSCWAMPLITUDE	S10	D10	695.0	n/a	good	n/a
 S10_D10 830	NIRSCWAMPLITUDE	S10	D10	830.0	n/a	good	n/a
 S11_D11 695	NIRSCWAMPLITUDE	S11	D11	695.0	n/a	good	n/a
