@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "Raw BIDS-NIRS conversion of a functional near-infrared spectroscopy dataset from 30 participants who applied cosmetic foundations and evaluated their willingness to pay during six trials each. Prefrontal light intensities were recorded continuously with a 52-channel-pair Hitachi ETG-4000 at 10 Hz (695 and 830 nm). The dataset includes event markers for baseline, application, evaluation and value-entry phases, with optode coordinates and channel quality annotations. Behavioral responses (willingness-to-pay ratings) are not included.",
-  "methods_description": "Recordings were acquired with a Hitachi ETG-4000 using a 3 × 11 prefrontal holder (17 sources, 16 detectors, 52 measurement pairs) at 10 Hz and two wavelengths (695 and 830 nm). Participants applied cosmetic foundations and evaluated their willingness to pay across six trials of four phases each. Optode positions were digitized per participant. Raw intensities were converted to SNIRF without filtering or resampling, and channels were audited for flat or saturated signals.",
+  "description": "Raw BIDS-NIRS dataset of prefrontal functional near-infrared spectroscopy recordings from 30 participants who applied cosmetic foundations and evaluated their willingness to pay. Each participant has one continuous SNIRF recording from a Hitachi ETG-4000 (52 measurement pairs, 104 channels, 10 Hz). Each of six trials per participant includes baseline, foundation application, evaluation, and value-entry phases. The dataset is a BIDS conversion of a public Figshare release.",
+  "methods_description": "Prefrontal light intensities were recorded with a Hitachi ETG-4000 at 10 Hz using a 3 x 11 holder (17 sources, 16 detectors, 52 measurement pairs) at nominal wavelengths of 695 and 830 nm. Participants completed six trials each, with phases for baseline, applying foundation, evaluation, and typing a willingness-to-pay value. Optode positions were digitized for each participant. Data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,32 +23,25 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "cosmetics"
     },
     {
       "term": "willingness to pay"
-    },
-    {
-      "term": "Cosmetics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003358"
-    },
-    {
-      "term": "Consumer Behavior",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003217"
     },
     {
       "term": "consumer neuroscience"
     },
     {
       "term": "Hitachi ETG-4000"
+    },
+    {
+      "term": "foundation application"
     }
   ],
   "related_identifiers": [
@@ -92,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a581499fb6832cc88af72d89d0fa2bde20b7e847f4d32ad292e46dc7a19be392"
+  "source_hash": "3a9719d2838f26f107ea241e0c2418548cc9ede3d18c92385e85a8b9a63b71de"
 }
