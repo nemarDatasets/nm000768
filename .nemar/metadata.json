@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 young women during a single, real use of a cosmetic foundation. Prefrontal hemodynamics were measured with a Hitachi ETG-4000 (52 channels, 10 Hz, 3x11 probe holder), and the data were used to examine willingness-to-pay-associated right prefrontal activation. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Prefrontal brain hemodynamics were recorded with a Hitachi ETG-4000 continuous-wave fNIRS system using a 3x11 probe holder (17 illuminating and 16 detecting probes, 3 cm inter-probe distance, 52 channels, 10 Hz sampling, 703.7/828.7 nm wavelengths). Probe positions were digitised in 3D for each participant. Participants used a cosmetic foundation in a real-use task.",
+  "description": "Raw BIDS-NIRS dataset of prefrontal functional near-infrared spectroscopy recordings from 30 participants who applied cosmetic foundations and evaluated their willingness to pay. Data were recorded with a Hitachi ETG-4000 (52 measurement pairs, 695 and 830 nm, 10 Hz) and converted to SNIRF with participant-specific optode coordinates and event tables. Each recording contains six trials with baseline, application, evaluation and value-typing phases.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz using a 3 × 11 prefrontal holder (17 sources, 16 detectors, 52 measurement pairs, 104 channels at nominal wavelengths of 695 and 830 nm). Participants completed six trials each, with four phases per trial: baseline, applying foundation, evaluation and typing a value. Optode positions were digitized per participant. Raw intensities were retained without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,7 +11,11 @@
     "Ippeita Dan": {},
     "Tagai, Keiko": {},
     "Sato, Chiho": {},
-    "Tokuda, Tatsuya": {}
+    "Tokuda, Tatsuya": {},
+    "Keith Kawabata Duncan": {},
+    "Keiko Tagai": {},
+    "Chiho Sato": {},
+    "Tatsuya Tokuda": {}
   },
   "keywords": [
     {
@@ -23,18 +27,23 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "Cosmetics",
+      "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003358"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "willingness to pay"
     },
     {
-      "term": "real-use task"
+      "term": "Cosmetics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003294"
+    },
+    {
+      "term": "neuroeconomics"
+    },
+    {
+      "term": "consumer behavior"
     }
   ],
   "related_identifiers": [
@@ -65,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "605 MB (125 files)"
+    "365 MB (64 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a44c733195743edfa192cd1a52f03e8b84547dcaff82755294dab6f7950ddbb5"
+  "source_hash": "a4197cc2493eb39f4f8f0e877916c2fd3cce5efc8d834aa8bedfb846e877957c"
 }
