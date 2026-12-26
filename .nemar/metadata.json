@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "Raw BIDS-NIRS dataset of prefrontal functional near-infrared spectroscopy recordings from 30 participants who applied cosmetic foundations and evaluated their willingness to pay. Data were recorded with a Hitachi ETG-4000 (52 measurement pairs, 695 and 830 nm, 10 Hz) and converted to SNIRF with participant-specific optode coordinates and event tables. Each recording contains six trials with baseline, application, evaluation and value-typing phases.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz using a 3 × 11 prefrontal holder (17 sources, 16 detectors, 52 measurement pairs, 104 channels at nominal wavelengths of 695 and 830 nm). Participants completed six trials each, with four phases per trial: baseline, applying foundation, evaluation and typing a value. Optode positions were digitized per participant. Raw intensities were retained without filtering or resampling.",
+  "description": "Raw BIDS-NIRS conversion of a functional near-infrared spectroscopy dataset from 30 participants who applied cosmetic foundations and evaluated their willingness to pay. Prefrontal light intensities were recorded continuously with a 52-channel Hitachi ETG-4000 at 10 Hz (695 and 830 nm). Each recording holds six trials, each with baseline, application, evaluation and value-typing phases.",
+  "methods_description": "Recordings were made with a Hitachi ETG-4000 continuous-wave fNIRS system using a 3 × 11 holder (17 sources, 16 detectors, 52 measurement pairs) at 10 Hz and wavelengths of 695 and 830 nm. Each participant performed six trials of applying foundation, evaluating it and typing a willingness-to-pay value. Digitized optode positions were recorded per participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,27 +23,26 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "willingness to pay"
     },
     {
       "term": "Cosmetics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003294"
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "neuroeconomics"
+      "term": "BIDS-NIRS"
     },
     {
-      "term": "consumer behavior"
+      "term": "consumer neuroscience"
+    },
+    {
+      "term": "neuromarketing"
     }
   ],
   "related_identifiers": [
@@ -87,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a4197cc2493eb39f4f8f0e877916c2fd3cce5efc8d834aa8bedfb846e877957c"
+  "source_hash": "2dadfee19a78ef8797bf6e6cc10508ad13a854e9a557531361b5cc4ecd4bceae"
 }
