@@ -1,7 +1,7 @@
 name	type	source	detector	wavelength_nominal	units	status	status_description
 S1_D1 695	NIRSCWAMPLITUDE	S1	D1	695.0	n/a	good	n/a
 S1_D1 830	NIRSCWAMPLITUDE	S1	D1	830.0	n/a	good	n/a
-S2_D2 695	NIRSCWAMPLITUDE	S2	D2	695.0	n/a	good	n/a
+S2_D2 695	NIRSCWAMPLITUDE	S2	D2	695.0	n/a	bad	flat/partial-flat signal (zero_diff_frac=0.32)
 S2_D2 830	NIRSCWAMPLITUDE	S2	D2	830.0	n/a	good	n/a
 S3_D3 695	NIRSCWAMPLITUDE	S3	D3	695.0	n/a	good	n/a
 S3_D3 830	NIRSCWAMPLITUDE	S3	D3	830.0	n/a	good	n/a
