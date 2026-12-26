@@ -4,11 +4,11 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Each row marks a boundary. Phase durations are not encoded in this column.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Numeric Mark code from the Hitachi export, interpreted using Trigger info.txt. Each phase has a start and end mark.",
     "Levels": {
       "1": "apply foundation (Apply)",
       "2": "baseline",

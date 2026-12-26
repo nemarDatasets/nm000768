@@ -4,11 +4,11 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Duncan, Keith Kawabata",
+    "Keith Kawabata Duncan",
     "Ippeita Dan",
-    "Tagai, Keiko",
-    "Sato, Chiho",
-    "Tokuda, Tatsuya"
+    "Keiko Tagai",
+    "Chiho Sato",
+    "Tatsuya Tokuda"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.7409834.v4",
@@ -26,12 +26,12 @@
     {
       "DOI": "10.6084/m9.figshare.7409834.v4",
       "URL": "https://figshare.com/articles/dataset/fNIRS_dataset_recorded_during_real_use_of_a_cosmetic_product/7409834/4",
-      "Version": "figshare version 4 (2018-12-03T07:47:20Z)"
+      "Version": "4"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2019.00016).",
   "EthicsApprovals": [
-    "under the approval of the local ethics committees of both Chuo University and Shiseido Global Innovation Center"
+    "The experiment was conducted in the Applied Cognitive Neuroscience Laboratory in Chuo University, Bunkyo-ku, Tokyo during the first half of 2017 under the approval of the local ethics committees of both Chuo University and Shiseido Global Innovation Center. All subjects gave written informed consent in accordance with the Declaration of Helsinki."
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }

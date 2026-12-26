@@ -1,5 +1,11 @@
+1.0.19	2026-12-26
+	- Reconciled the README with the current tree. Neither workbook nor any original timestamped export remains. Preserved Figshare v4 attribution (10.6084/m9.figshare.7409834.v4) and conversion details.
+	- Clarified the age field, event boundaries, optode labels and positions. Quoted the study approval and consent in full.
+	- Refreshed NeuralReport for all 30 recordings. Restored the working directory expression in the archived enrichment script.
+	- Removed personal contact addresses from archived scripts and individual source filenames from coordinate descriptions.
+
 1.0.18	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
 	- Renamed README to README.md, documented 104 optical channels per recording at 10.0 Hz, reconciled README.md and sourcedata/README with actual files on disk (retaining Subject01-30.csv, Subject01-30.pos, Trigger info.txt, and anonymous 01-30 participant_codes.tsv; confirming the two .xlsx workbooks were removed in v1.0.15), and added Directory layout section.
 	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
@@ -17,7 +23,7 @@
 
 1.0.14	2026-12-04
 	- Pinned exact Figshare version 4 DOI (10.6084/m9.figshare.7409834.v4, 2018-12-03T07:47:20Z) across dataset_description.json, .nemar/metadata.json, README, and sourcedata/README.
-	- Updated MANIFEST.tsv, EXCLUDED.tsv, and READMEs to omit the 30 dated Subject*.csv exports and 2 .xlsx workbooks from sourcedata/figshare_7409834/ (retaining 30 .pos + Trigger info.txt).
+	- Edited the manifests and documentation to describe intended omissions. The reviewed tree still contained both workbooks. See 1.0.15 and the subsequent removal of the original files.
 	- Repaired false no-licence boilerplate and private-copy wording; Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13	2026-12-02
