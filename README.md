@@ -31,4 +31,4 @@ Each recording contains six trials and 48 event rows, for 1,440 rows overall. Th
 
 ## Channel Quality Notes
 
-All 30 SNIRF recordings were audited for flat, constant, and saturated channels. 17 channels constant/saturated throughout the recording and 42 channels saturated at ceiling/floor (>=50% of samples) or partial-flat were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables.
+All 30 SNIRF recordings were audited for flat, constant, and saturated channels. 79 channels (17 constant/saturated throughout, 42 >=50%-saturated, and 20 partial-flat; total 79 bad rows including any pre-existing) were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables.

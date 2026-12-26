@@ -1,3 +1,6 @@
+1.0.23 2026-12-26
+	- Reconciled exact bad-channel count in README.md and CHANGES to match *_channels.tsv (79 total bad rows, incl. 17 constant/saturated-throughout, 42 >=50%-saturated, and 20 partial-flat).
+
 1.0.22 2026-12-26
 	- Marked 17 constant/saturated-throughout, 42 >=50%-saturated, and 14 additional partial-flat channels bad with status_description in *_channels.tsv; documented in README.md.
 	- Condensed older changelog entries to keep CHANGES concise.
