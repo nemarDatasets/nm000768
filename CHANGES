@@ -1,3 +1,6 @@
+1.0.21 2026-12-26
+	- Marked 17 constant/saturated-throughout and 42 >=50%-saturated/partial-flat channels bad with status_description in *_channels.tsv and documented in README.md.
+
 1.0.20	2026-12-26
 	- Clarified historical inventory entries. Archived the internal measurement inventory and paper comparison reports outside this tree.
 	- The conversion script now discovers the 30 CSV inputs in the downloaded Figshare release.

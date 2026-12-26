@@ -28,3 +28,7 @@ The 3 × 11 holder has 17 physical sources and 16 detectors. The SNIRF and BIDS 
 ## Events
 
 Each recording contains six trials and 48 event rows, for 1,440 rows overall. The Mark codes are 2 for baseline, 1 for applying foundation, 4 for evaluation and 9 for typing a value. Each phase has two successive marks with the same code. Subtract the first onset from the second to obtain its duration. The duration column is `n/a`. BodyMovement, RemovalMark and PreScan columns are excluded.
+
+## Channel Quality Notes
+
+All 30 SNIRF recordings were audited for flat, constant, and saturated channels. 17 channels constant/saturated throughout the recording and 42 channels saturated at ceiling/floor (>=50% of samples) or partial-flat were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables.
