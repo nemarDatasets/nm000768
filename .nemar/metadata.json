@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "Raw BIDS-NIRS dataset of prefrontal functional near-infrared spectroscopy recordings from 30 participants who applied cosmetic foundations in a real-use setting and evaluated their willingness to pay. Each participant has one continuous SNIRF recording with 104 channels from a 3 × 11 holder, along with event tables, optode coordinates and channel quality annotations. The dataset supports study of prefrontal activity during real cosmetic use and valuation.",
-  "methods_description": "Recordings used a Hitachi ETG-4000 continuous-wave fNIRS system sampled at 10 Hz. It used 52 measurement pairs at nominal wavelengths of 695 and 830 nm. Each participant completed six trials with four phases: baseline, applying foundation, evaluation and typing a value. Optode positions were digitized per participant. Raw intensities were retained without filtering or resampling.",
+  "description": "Raw BIDS-NIRS conversion of a functional near-infrared spectroscopy dataset from 30 participants who applied cosmetic foundations and evaluated their willingness to pay during six trials each. Prefrontal light intensities were recorded continuously with a 52-channel-pair Hitachi ETG-4000 at 10 Hz (695 and 830 nm). The dataset includes event markers for baseline, application, evaluation and value-entry phases, with optode coordinates and channel quality annotations. Behavioral responses (willingness-to-pay ratings) are not included.",
+  "methods_description": "Recordings were acquired with a Hitachi ETG-4000 using a 3 × 11 prefrontal holder (17 sources, 16 detectors, 52 measurement pairs) at 10 Hz and two wavelengths (695 and 830 nm). Participants applied cosmetic foundations and evaluated their willingness to pay across six trials of four phases each. Optode positions were digitized per participant. Raw intensities were converted to SNIRF without filtering or resampling, and channels were audited for flat or saturated signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,15 +32,23 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
+      "term": "willingness to pay"
+    },
+    {
       "term": "Cosmetics",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003358"
     },
     {
-      "term": "willingness to pay"
+      "term": "Consumer Behavior",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003217"
     },
     {
-      "term": "SNIRF"
+      "term": "consumer neuroscience"
+    },
+    {
+      "term": "Hitachi ETG-4000"
     }
   ],
   "related_identifiers": [
@@ -84,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7e871c5154c40e702f0f5914926139438270a9ac118a4ce38a9d61ef1ac564f9"
+  "source_hash": "a581499fb6832cc88af72d89d0fa2bde20b7e847f4d32ad292e46dc7a19be392"
 }
