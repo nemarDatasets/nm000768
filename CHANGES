@@ -1,3 +1,6 @@
+1.0.24 2026-12-26
+	- README: corrected the counts of saturated channels (17 throughout, 40 for at least half of the recording, 22 for 13 to 46%) and noted 12 comparable channels that are still marked good. No recording or channel table changed.
+
 1.0.23 2026-12-26
 	- Reconciled exact bad-channel count in README.md and CHANGES to match *_channels.tsv (79 total bad rows, incl. 17 constant/saturated-throughout, 42 >=50%-saturated, and 20 partial-flat).
 

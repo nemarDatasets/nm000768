@@ -31,4 +31,10 @@ Each recording contains six trials and 48 event rows, for 1,440 rows overall. Th
 
 ## Channel Quality Notes
 
-All 30 SNIRF recordings were audited for flat, constant, and saturated channels. 79 channels (17 constant/saturated throughout, 42 >=50%-saturated, and 20 partial-flat; total 79 bad rows including any pre-existing) were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables.
+The recorded values have an upper limit of 5.0. In all 30 recordings, 79 of the 3,120 channels are marked `status="bad"` in the `*_channels.tsv` tables, with a reason in `status_description`:
+
+- 17 channels in 7 participants are at the limit throughout and hold no signal.
+- 40 channels are at the limit for at least half of the recording. Together with the 17 above, this makes 57 channels in 11 participants.
+- 22 channels are at the limit for 13 to 46% of the recording. Their `status_description` calls them flat or partial-flat, but the cause is the limit.
+
+The last group does not follow a fixed threshold: 12 channels that are at the limit for 13 to 36% of the recording are still marked `good`. For a uniform rule, count the samples at 5.0 in each channel and apply your own threshold.
