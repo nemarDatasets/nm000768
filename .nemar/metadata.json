@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset recorded during real use of a cosmetic product",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants who applied cosmetic foundations in a real-use setting and rated their willingness to pay. Data were acquired with a Hitachi ETG-4000 (52 measurement pairs, 695 and 830 nm, 10 Hz) and converted to BIDS-NIRS with SNIRF files, optode coordinates, events for four trial phases, and channel quality annotations.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 using a 3 × 11 probe holder (17 sources, 16 detectors, 52 measurement pairs) at nominal wavelengths of 695 and 830 nm and a 10 Hz sampling rate. Each participant completed six trials, each with baseline, foundation application, evaluation, and value-typing phases. Optode positions were digitized per participant.",
+  "description": "Prefrontal fNIRS recordings from 30 participants who applied cosmetic foundations and evaluated their willingness to pay for them during real product use. Data were acquired with a Hitachi ETG-4000 (3 × 11 holder, 52 measurement pairs, 695 and 830 nm, 10 Hz) and converted to BIDS-NIRS with SNIRF files, per-participant optode coordinates, event tables and channel quality annotations. Each recording has six trials with baseline, foundation application, evaluation and value-entry phases.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz over the prefrontal cortex using a 3 × 11 probe holder (17 sources, 16 detectors, 52 pairs, 104 channels at nominal wavelengths of 695 and 830 nm). Each participant completed six trials, each consisting of baseline, applying foundation, evaluation and typing a willingness-to-pay value. Optode positions were digitized per participant. Raw intensities were retained without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,9 +18,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "prefrontal cortex"
@@ -32,7 +30,7 @@
       "term": "cosmetics"
     },
     {
-      "term": "consumer neuroscience"
+      "term": "neuroeconomics"
     }
   ],
   "related_identifiers": [
@@ -76,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b95597ac3a290c26bb7ffc97b55ff613b43e69c344b481dd2154138774173dac"
+  "source_hash": "51b166c25628c676d2dc4e4872af613a31c1b4f54743ab3b443e3731c2b1f486"
 }
