@@ -1,4 +1,5 @@
 1.0.24 2026-12-26
+	- Marked one more channel bad (S34_D34 at 695 nm in sub-13), because more than half of its samples are zero or negative; 80 bad channels in total. README: names five more channels with many such samples. No recording changed.
 	- README: corrected the counts of saturated channels (17 throughout, 40 for at least half of the recording, 22 for 13 to 46%) and noted 12 comparable channels that are still marked good. No recording or channel table changed.
 
 1.0.23 2026-12-26

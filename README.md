@@ -31,10 +31,13 @@ Each recording contains six trials and 48 event rows, for 1,440 rows overall. Th
 
 ## Channel Quality Notes
 
-The recorded values have an upper limit of 5.0. In all 30 recordings, 79 of the 3,120 channels are marked `status="bad"` in the `*_channels.tsv` tables, with a reason in `status_description`:
+The recorded values have an upper limit of 5.0. In all 30 recordings, 80 of the 3,120 channels are marked `status="bad"` in the `*_channels.tsv` tables, with a reason in `status_description`:
 
 - 17 channels in 7 participants are at the limit throughout and hold no signal.
 - 40 channels are at the limit for at least half of the recording. Together with the 17 above, this makes 57 channels in 11 participants.
 - 22 channels are at the limit for 13 to 46% of the recording. Their `status_description` calls them flat or partial-flat, but the cause is the limit.
+- 1 channel (S34_D34 at 695 nm in sub-13) has zero or negative values in 63.9% of the samples, so no optical density can be computed for them.
 
-The last group does not follow a fixed threshold: 12 channels that are at the limit for 13 to 36% of the recording are still marked `good`. For a uniform rule, count the samples at 5.0 in each channel and apply your own threshold.
+The group of 22 does not follow a fixed threshold: 12 channels that are at the limit for 13 to 36% of the recording are still marked `good`. For a uniform rule, count the samples at 5.0 in each channel and apply your own threshold.
+
+Four more channels at 695 nm are zero or negative in 30 to 36% of the samples: S52_D52 in sub-06, S1_D1 in sub-20 (marked `bad` for the limit), and S33_D33 and S43_D43 in sub-21. The same holds for S34_D34 at 830 nm in sub-13 (36%). Check them before computing HbO and HbR.
