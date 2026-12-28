@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000768-blue)](https://doi.org/10.82901/nemar.nm000768)
+
 # fNIRS dataset recorded during real use of a cosmetic product
 
 This raw BIDS-NIRS dataset contains prefrontal light intensities from 30 participants who applied cosmetic foundations and evaluated their willingness to pay. Each participant has one continuous SNIRF recording. The task label `cosmetic` covers all four phases of each trial.
